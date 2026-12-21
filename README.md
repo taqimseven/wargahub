@@ -8,8 +8,6 @@ Belum ada backend, autentikasi atau otorisasi produksi, penyimpan dokumen, pemba
 
 ## Screenshot aplikasi
 
-Screenshot berikut diambil dari aplikasi React yang berjalan di Chromium dengan data simulasi. Seluruh gambar sudah disertakan dalam folder `docs/screenshots/`.
-
 ### Beranda warga – desktop
 
 ![Beranda desktop](docs/screenshots/01-beranda-desktop.png)
@@ -37,16 +35,3 @@ Screenshot berikut diambil dari aplikasi React yang berjalan di Chromium dengan 
 ### Pantauan CCTV (simulasi, belum terhubung)
 
 ![CCTV](docs/screenshots/05-cctv.png)
-
-## Generate ulang screenshot (opsional)
-
-Screenshot sudah tersedia, jadi langkah ini hanya diperlukan jika desain aplikasi berubah.
-
-```bash
-npm ci
-npm install --no-save --package-lock=false playwright
-npx playwright install chromium
-node scripts/screenshots.mjs
-```
-
-Gambar baru akan menggantikan PNG di `docs/screenshots/`. Commit perubahan tersebut bersama perubahan source code.
